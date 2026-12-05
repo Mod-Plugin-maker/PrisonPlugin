@@ -27,11 +27,7 @@ public class LockdownManager {
 
     public void startLockdown(Player initiator) {
         if (lockdownActive) {
-            initiator.sendMessage(Component.text("⚠ PRISON LOCKDOWN INITIATED ⚠", NamedTextColor.DARK_RED)
-                    .append(Component.newline())
-                    .append(Component.text("All keycard doors are now sealed. Remain in your cells.", NamedTextColor.RED)));
-
-            // Fixed in full version - see local
+            initiator.sendMessage(Component.text("Lockdown is already active!", NamedTextColor.RED));
             return;
         }
 
