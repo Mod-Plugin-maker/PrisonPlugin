@@ -1,0 +1,38 @@
+name: PrisonPlugin
+version: '${project.version}'
+main: com.prisonplugin.PrisonPlugin
+api-version: '1.21'
+authors: [Grok]
+description: Fully functioning prison with 3x3 keycard doors, lockdown, tazer, baton, cuffs, pepper spray and full guard gear
+commands:
+  prison:
+    description: Prison related commands (build, lockdown)
+    usage: /prison <build|lockdown|help>
+    permission: prison.admin
+  keycard:
+    description: Get a keycard
+    usage: /keycard
+    permission: prison.keycard
+  gear:
+    description: Get full guard loadout
+    usage: /gear
+    permission: prison.gear
+permissions:
+  prison.admin:
+    description: Allows building the prison and basic admin
+    default: op
+  prison.lockdown:
+    description: Allows starting/stopping lockdown
+    default: op
+  prison.lockdown.bypass:
+    description: Allows using keycards even during lockdown
+    default: op
+  prison.keycard:
+    description: Allows getting a keycard
+    default: op
+  prison.gear:
+    description: Allows getting the full guard loadout
+    default: op
+  prison.use:
+    description: Allows using keycard, tazer, cuffs, baton, etc.
+    default: true
